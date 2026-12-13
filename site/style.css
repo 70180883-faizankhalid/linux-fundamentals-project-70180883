@@ -282,3 +282,20 @@ footer {
     }
 }
 
+/* Robotics and AI portfolio illustration */
+
+.robotics-visual {
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.robotics-visual img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+    border: 1px solid #29465b;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
