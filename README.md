@@ -188,3 +188,12 @@ Create a backup:
 Check Docker containers:
 
     docker ps
+
+## Project Structure
+
+- `site/` - Portfolio website pages, styles, and images.
+- `scripts/deploy.sh` - Builds and deploys the Docker container.
+- `scripts/healthcheck.sh` - Checks website availability.
+- `scripts/backup.sh` - Creates timestamped backups.
+- `Dockerfile` - Defines the Nginx website image.
+- `evidence/` - Project implementation evidence.
