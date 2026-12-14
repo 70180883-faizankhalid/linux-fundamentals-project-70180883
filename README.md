@@ -163,3 +163,28 @@ GitHub: https://github.com/70180883-faizankhalid
 ---
 
 This project was developed as part of the Linux Fundamentals course to demonstrate practical skills in Linux administration, cloud deployment, containerization, automation, and server security.
+
+## Security and Maintenance
+
+- Automatic security updates are enabled.
+- SSH root login and password authentication are disabled.
+- UFW firewall allows SSH and HTTP traffic.
+- Project scripts use restricted permissions.
+- Lynis is used for security auditing.
+- Automated health checks run every five minutes.
+- Daily backups are scheduled using cron.
+- Docker container uses the unless-stopped restart policy.
+
+## Monitoring Commands
+
+Check website health:
+
+    ./scripts/healthcheck.sh
+
+Create a backup:
+
+    ./scripts/backup.sh
+
+Check Docker containers:
+
+    docker ps
