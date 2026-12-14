@@ -105,6 +105,10 @@ The following security measures were implemented:
 4. SSH password authentication disabled.
 5. SSH maximum authentication attempts limited to three.
 6. UFW firewall enabled with SSH and HTTP rules.
+   - Default incoming traffic: deny.
+   - Default outgoing traffic: allow.
+   - SSH access: TCP port 22.
+   - HTTP access: TCP port 80.
 7. Unnecessary Apache packages removed.
 8. Bash script permissions restricted to 750.
 9. SSH login activity monitored.
